@@ -11,6 +11,9 @@
 - [FireStep wiki - Delta Calibration](https://github.com/firepick1/FireStep/wiki/Delta-Calibration)
 - [FireStep wiki - JSON-Reference](https://github.com/firepick1/FireStep/wiki/JSON-Reference)
 
+## FirePick Delta new documentation
+- [FirePick wiki](http://firepick.github.io/)
+
 ## FirePick Delta original documentation
 - [FirePick Delta Dozuki](http://firepickdelta.dozuki.com/)
 - [FirePick Delta](http://delta.firepick.org/)
