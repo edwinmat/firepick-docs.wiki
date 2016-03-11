@@ -1,5 +1,8 @@
 # FirePick Delta - Links to documentation
 
+- [FirePick.org](http://www.firepick.org/)
+- [FirePick Github](https://github.com/firepick)
+
 ## Loose Canon - Karl
 - [LC STLs](https://github.com/firepick1/FPD-LooseCanon/tree/dev/mechanical/3DLCxxxx%20-%20LooseCanon%20parts/STL)
 - [STLs](https://github.com/firepick1/FPD-LooseCanon/tree/dev/mechanical/3Dxxxx%20-%203D%20printed%20parts/STL)
